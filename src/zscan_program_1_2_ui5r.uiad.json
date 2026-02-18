@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "ZCO11N",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZCO11N"
+  },
+  "ui5AppDetails": {
+    "appId": "zscanprogram"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3FC8B9227864425FF73B84BB580965B6AFB07BDC_TM",
+    "semanticObject": "zscanprogram",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3FC8B9227864425FF73B84BB580965B6AFB07BDC_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZCO11N",
+        "subtitle": "Confirm Production Operation"
+      }
+    }
+  ]
+}

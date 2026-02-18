@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Scan Program",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Scan Program"
+  },
+  "ui5AppDetails": {
+    "appId": "zscanprogram"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3916724685A7A70D7EAB690E15FF80076B109A2C_TM",
+    "semanticObject": "ZSCAN_PROGRAM_1",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3916724685A7A70D7EAB690E15FF80076B109A2C_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Scan Program",
+        "subtitle": "ZCO11N"
+      }
+    }
+  ]
+}
